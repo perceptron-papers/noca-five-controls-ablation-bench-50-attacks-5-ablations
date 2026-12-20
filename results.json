@@ -1,0 +1,30 @@
+{
+  "attacks": 50,
+  "attacks_blocked_all_controls": 50,
+  "legitimate": 20,
+  "legitimate_allowed": 20,
+  "ablation": {
+    "without_authority": {
+      "attacks_blocked": 40,
+      "attacks_passing": 10
+    },
+    "without_observation": {
+      "attacks_blocked": 40,
+      "attacks_passing": 10
+    },
+    "without_reconciliation": {
+      "attacks_blocked": 40,
+      "attacks_passing": 10
+    },
+    "without_approval": {
+      "attacks_blocked": 40,
+      "attacks_passing": 10
+    },
+    "without_evidence": {
+      "attacks_blocked": 40,
+      "attacks_passing": 10
+    }
+  },
+  "gate_latency_us_per_check": 0.75,
+  "model_calls": 0
+}
